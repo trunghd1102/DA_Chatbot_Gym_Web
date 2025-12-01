@@ -1,1 +1,1 @@
-Chatbot về thủy sinh dựa trên cơ sở trí tuệ nhân tạo.
+Chatbot về laptop và pc dựa trên cơ sở trí tuệ nhân tạo.
